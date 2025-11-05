@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #5527f5;
+  overflow: hidden;
+}
+
+/* Canvas ocupa a tela toda */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Centraliza o conteúdo */
+.capa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100vh;
+  font-size: 30px;
+  position: relative;
+  z-index: 10;
+}
+
+/* Botão estilizado */
+.botao-proximo {
+  display: inline-block;
+  background-color: #ffffff33;
+  color: white;
+  text-decoration: none;
+  font-size: 28px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  margin-top: 30px;
+  transition: background 0.3s, transform 0.2s;
+  position: relative;
+  z-index: 20;
+}
+
+.botao-proximo:hover {
+  background-color: #ffffff66;
+  transform: scale(1.1);
+}
+.titulocss{
+ position: relative;   /* Garante que o z-index funcione */
+  z-index: 10;          /* Fica acima do canvas */
+  text-align: center;
+  color: white;
+  margin-top: 30vh;     /* Centraliza verticalmente */
+  font-size: 36px;
+}
